@@ -3,9 +3,10 @@ const input = document.getElementById("task-input");
 const list = document.getElementById("task-list");
 const counter = document.getElementById("counter");
 
-let tasks = [];
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function render() {
+  localStorage.setItem("tasks", JSON.stringify(tasks));
   list.innerHTML = "";
 
   tasks.forEach((task, index) => {
