@@ -1,2 +1,2 @@
 # 2tindDemo
-linear demo
+linear demo.
