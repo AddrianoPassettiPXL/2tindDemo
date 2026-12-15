@@ -83,3 +83,7 @@ li.done span {
   color: #666;
   font-size: 14px;
 }
+li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
