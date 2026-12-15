@@ -37,9 +37,8 @@ function render() {
   });
 
   const open = tasks.filter((t) => !t.done).length;
-  counter.textContent = `${open} open ${open === 1 ? "task" : "tasks"} of ${tasks.length}`;
+  counter.textContent = `${open} open task(s) of ${tasks.length}`;
 }
-
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
