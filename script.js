@@ -20,6 +20,7 @@ function render() {
       tasks[index].done = checkbox.checked;
       render();
     });
+    
 
     const text = document.createElement("span");
     text.textContent = task.text;
