@@ -25,7 +25,7 @@ function render() {
     text.textContent = task.text;
 
     const del = document.createElement("button");
-    del.textContent = "Verwijder";
+    del.textContent = "Delete";
     del.className = "delete";
     del.addEventListener("click", () => {
       tasks.splice(index, 1);
@@ -37,7 +37,7 @@ function render() {
   });
 
   const open = tasks.filter((t) => !t.done).length;
-  counter.textContent = `${open} open taak/taken van ${tasks.length}`;
+  counter.textContent = `${open} open task(s) of ${tasks.length}`;
 }
 
 form.addEventListener("submit", (e) => {
