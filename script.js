@@ -50,4 +50,9 @@ form.addEventListener("submit", (e) => {
   render();
 });
 
+document.getElementById("clear-done").addEventListener("click", () => {
+  tasks = tasks.filter((t) => !t.done);
+  render();
+});
+
 render();
