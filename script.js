@@ -40,6 +40,7 @@ function render() {
   counter.textContent = `${open} open ${open === 1 ? "task" : "tasks"} of ${tasks.length}`;
 }
 
+
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const text = input.value.trim();
